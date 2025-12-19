@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(320deg, darkblue, rgb(0, 73, 142));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 20px;
+}
+
+.container {
+    min-height: 70vh;
+    width: 90vw;
+    max-width: 600px;
+    background: linear-gradient(240deg, rgb(0, 74, 163), darkblue);
+    border-radius: 50px;
+    padding: 40px;
+    border: 5px solid darkblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.5s ease;
+}
+.container:hover {
+    transition: 0.5s ease;
+    transform: scale(1.05);
+}
+
+.question-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.container h1 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.container h2 {
+    color: white;
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container button {
+    width: 100%;
+    height: 60px;
+    border-radius: 20px;
+    background: linear-gradient(420deg, darkblue, blue);
+    color: white;
+    border: 2px solid rgb(80, 57, 255);
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.container button:hover {
+    background: linear-gradient(420deg, blue, rgb(80, 57, 255));
+    transform: scale(1.02);
+}
+/* 
+.correct {
+    background: linear-gradient(420deg, green, lightgreen) !important;
+    border-color: green !important;
+}
+
+.incorrect {
+    background: linear-gradient(420deg, darkred, red) !important;
+    border-color: darkred !important;
+} */
+
+.score-section {
+    text-align: center;
+    color: white;
+}
+
+.score-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.score-section p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.restart-btn {
+    background: linear-gradient(420deg, green, lightgreen) !important;
+    border-color: green !important;
+    margin: 0 auto;
+    max-width: 300px;
+}
+
+.loading {
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.error {
+    color: #ffcccc;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.progress {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    opacity: 0.8;
+}
